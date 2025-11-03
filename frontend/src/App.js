@@ -98,7 +98,7 @@ function App() {
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-r from-indigo-200 to-purple-200 rounded-full blur-3xl opacity-30"></div>
               <img
-                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&h=500&fit=crop"
+                src="https://customer-assets.emergentagent.com/job_skill-showcase-176/artifacts/kb7l3b0u_WhatsApp%20Image%202025-11-03%20at%2019.48.39_2c7eafeb.jpg"
                 alt="Profile"
                 className="relative rounded-full w-80 h-80 object-cover border-8 border-white shadow-2xl"
                 data-testid="profile-image"
